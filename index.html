@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Match SA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="home-screen">
+    <h1>Welcome to Job Match SA</h1>
+    <button onclick="showScreen('jobseeker')">I am a Job Seeker</button>
+    <button onclick="showScreen('employer')">I am an Employer</button>
+  </div>
+
+  <div id="jobseeker-screen" style="display:none;">
+    <h2>Job Seeker Registration</h2>
+    <input id="js-name" placeholder="Enter your name"><br>
+    <input id="js-skills" placeholder="Enter your skills"><br>
+    <button onclick="submitJobSeeker()">Submit</button>
+    <p id="js-message"></p>
+    <button onclick="showScreen('home')">Back</button>
+  </div>
+
+  <div id="employer-screen" style="display:none;">
+    <h2>Employer Job Post</h2>
+    <input id="emp-title" placeholder="Job Title"><br>
+    <input id="emp-desc" placeholder="Job Description / Skills"><br>
+    <button onclick="submitJobPost()">Post Job</button>
+    <p id="emp-message"></p>
+    <button onclick="showScreen('home')">Back</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
